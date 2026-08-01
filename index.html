@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO-DO-LIST</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="sheet">
+        <div class="margin-rule"></div>
+        <header>
+            <div class="eyebrow" id="today-label">Registre</div>
+            <h1>Taches du jour</h1>
+        </header>
+
+        <form class="add-form" id="add-form">
+            <input type="text" id="task-input" placeholder="ecrire une nouvelle entree" autocomplete="off">
+            <button type="submit" id="add-btn" aria-label="Ajouter la tache">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M8 1V15M1 8H15" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                </svg>
+            </button>
+        </form>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="toutes">Toutes <span class="count" data-count="toutes">(0)</span></button>
+    <button class="filter-btn" data-filter="encours">En cours <span class="count" data-count="encours">(0)</span></button>
+    <button class="filter-btn" data-filter="terminees">Terminées <span class="count" data-count="terminees">(0)</span></button>
+  </div>
+
+  <div id="task-list" class="task-list"></div>
+  <div id="empty-state" class="empty-state" style="display:none;"></div>
+
+  <footer>
+    <span id="tally-text">Aucune entrée</span>
+    <div class="progress-track">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+  </footer>
+    </div>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
